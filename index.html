@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knitdown</title>
+<meta name="description" content="Draw a colorwork or lace chart and get written row-by-row knitting instructions, stitch counts and yarn estimates.">
+<meta property="og:title" content="Knitdown">
+<meta property="og:description" content="Draw a colorwork or lace chart and get written row-by-row knitting instructions, stitch counts and yarn estimates.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/knitdown-charts/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/knitdown-charts/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2B5F75">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Knitdown</h1><p>Draw the chart. Read the pattern. Lose count of nothing.</p></header>
+<main class="g"><section class="card"><h2>Chart</h2><div class="tools" id="st"></div><div class="tools" id="yn"></div><canvas id="c" role="img" aria-label="Knitting chart"></canvas><div class="tools" id="ps"></div></section>
+<section class="card"><h2>Fabric</h2><canvas id="k" role="img" aria-label="Preview of knitted fabric"></canvas><p id="yd" style="margin-top:12px"></p></section>
+<section class="card"><h2>Written pattern</h2><p id="co" style="margin-bottom:8px"></p><ol id="w"></ol><div class="acts"><button id="nx">Finished this row</button><button id="cp">Copy pattern</button></div></section>
+<section class="card"><h2>Size</h2><div class="num"><label>Chart stitches<input id="nw" type="number" min="4" max="32"></label><label>Chart rows<input id="nh" type="number" min="4" max="32"></label><label>Repeats across<input id="rp" type="number" min="1" max="30" value="4"></label><label>Stitches per 4 in<input id="gs" type="number" min="8" max="40" value="22"></label><label>Rows per 4 in<input id="gr" type="number" min="8" max="50" value="30"></label></div><p id="sz"></p></section></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
